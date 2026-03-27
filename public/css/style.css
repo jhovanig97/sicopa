@@ -1,0 +1,86 @@
+/* Definir variables globales */
+:root {
+    --color-institucional: #6A0D25;
+    --color-institucional-hover: #4f0a1c;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f6f9;
+}
+
+/* Resaltar campos de formulario */
+.form-control:focus {
+    border-color: var(--color-institucional);
+    box-shadow: 0 0 0 0.25rem rgba(106, 13, 37, 0.25);
+    background-color: #ffffff;
+}
+
+.form-control {
+    background-color: #f8f9fa;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+/* Forzar texto en mayúsculas */
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+/* Animar enlaces */
+a {
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: var(--color-institucional-hover) !important;
+}
+
+
+
+/* Ajustar imágenes */
+img[alt="Logo UPA"],
+img[alt="Logo"] {
+    object-fit: contain;
+}
+
+/* Animar tarjetas de estado */
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Animar menú principal */
+.menu-card {
+    transition: all 0.3s ease;
+    border: 2px solid transparent !important;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(106, 13, 37, 0.15) !important;
+    border-color: rgba(106, 13, 37, 0.3) !important;
+}
+
+.menu-card:hover .icon-circle {
+    background-color: #6A0D25 !important;
+    color: white !important;
+    transition: all 0.3s ease;
+}
+
+/* Animar carga visual */
+.fade-in {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
